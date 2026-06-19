@@ -1,0 +1,21 @@
+[submodule "(1) House Prices"]
+	path = (1) House Prices
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW1.git
+[submodule "(2) Ridge and LASSO"]
+	path = (2) Ridge and LASSO
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW2.git
+[submodule "(3) Sentiment Analysis with Logistic Regression"]
+	path = (3) Sentiment Analysis with Logistic Regression
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW3.git
+[submodule "(4) Loan Safety with Decision Trees"]
+	path = (4) Loan Safety with Decision Trees
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW4.git
+[submodule "(5) Education Data"]
+	path = (5) Education Data
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW5.git
+[submodule "(6) k-means with Text Data"]
+	path = (6) k-means with Text Data
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW6.git
+[submodule "(7) Recommendation with Text Data"]
+	path = (7) Recommendation with Text Data
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-HW7.git
